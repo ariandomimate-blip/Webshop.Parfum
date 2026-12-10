@@ -1,13 +1,6 @@
 {
   "brand": "ATG Parfums",
   "payment_methods": {
-    "SEPA": {
-      "enabled": true,
-      "account_holder": "Adriano Luca Gauß",
-      "iban": "BE60903031556270",
-      "swift_bic": "TRWIBEB1XXX",
-      "payment_reference": "Order number"
-    },
     "BTC": {
       "enabled": true,
       "network": "Bitcoin mainnet",
@@ -17,6 +10,15 @@
         "format": "bitcoin-uri",
         "include_order_amount": true
       }
+    },
+    "SEPA": {
+      "enabled": false,
+      "requires_admin_configuration": true,
+      "missing_fields": [
+        "account_holder",
+        "iban",
+        "bic"
+      ]
     }
   },
   "payment_wallets": {
@@ -26,5 +28,10 @@
     "automatic": false,
     "require_verified_transaction": true,
     "require_txid_for_btc": true
+  },
+  "telegram": {
+    "enabled": false,
+    "bot_token_env": "TELEGRAM_BOT_TOKEN",
+    "chat_id_env": "TELEGRAM_CHAT_ID"
   }
 }
