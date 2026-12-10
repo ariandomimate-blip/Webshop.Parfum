@@ -145,7 +145,7 @@ function imageCatalogDescription(name){
   if(name.startsWith("Tom Ford")) return "Tom-Ford-Duft mit charakteristisch intensiver, hochwertiger Komposition; die genaue Variante ist auf dem Foto nicht eindeutig lesbar.";
   return "Duftprofil passend zur auf dem Produktfoto erkennbaren Duftlinie; die genaue Variante ist auf dem Bild nicht vollständig lesbar.";
 }
-const products=Array.from({length:332},(_,i)=>{const id=i+1,name=labels[id]||"ATG Parfum "+String(id).padStart(3,"0"),price=/Louis Vuitton|Xerjoff/.test(name)?100:80;return {id,name,slug:name.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")+"-"+String(id).padStart(3,"0"),notes:"Originalprodukt · Duftlinie",price,image:"/product-image/"+id,description:descByName[name]||"Originalabbildung des Duftes "+name+"."};});
+const products=Array.from({length:332},(_,i)=>{const id=i+1,name=labels[id]||"ATG Parfum "+String(id).padStart(3,"0"),price=55;return {id,name,slug:name.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")+"-"+String(id).padStart(3,"0"),notes:"Originalprodukt · Duftlinie",price,image:"/product-image/"+id,description:descByName[name]||"Originalabbildung des Duftes "+name+"."};});
 products.forEach(p=>{const n=IMAGE_NAME_OVERRIDES[String(p.id)];if(n){p.name=n;p.description=imageCatalogDescription(n);}});
 products.forEach(p=>{p.slug=p.name.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")+"-"+String(p.id).padStart(3,"0");});
 products.sort((a,b)=>{const aAtg=a.name.endsWith(" ATG"),bAtg=b.name.endsWith(" ATG");if(aAtg!==bAtg)return aAtg?1:-1;return a.id-b.id;});
