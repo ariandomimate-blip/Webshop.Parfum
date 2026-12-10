@@ -1,0 +1,489 @@
+{
+  "source": "Parfüm.pdf",
+  "stockBasis": "Aktueller Bestand",
+  "items": [
+    {
+      "brand": "Louis Vuitton",
+      "name": "Cactus Garden",
+      "quantity": 2
+    },
+    {
+      "brand": "Louis Vuitton",
+      "name": "After swim",
+      "quantity": 1
+    },
+    {
+      "brand": "Louis Vuitton",
+      "name": "Elves",
+      "quantity": 2
+    },
+    {
+      "brand": "Louis Vuitton",
+      "name": "Ink Mark",
+      "quantity": 6
+    },
+    {
+      "brand": "Louis Vuitton",
+      "name": "Rain Tea",
+      "quantity": 6
+    },
+    {
+      "brand": "Louis Vuitton",
+      "name": "Apogge",
+      "quantity": 3
+    },
+    {
+      "brand": "Louis Vuitton",
+      "name": "Matiere Noir",
+      "quantity": 1
+    },
+    {
+      "brand": "Xerjoff",
+      "name": "Hayat",
+      "quantity": 1
+    },
+    {
+      "brand": "Lamborghini",
+      "name": "Perseveranza",
+      "quantity": 6
+    },
+    {
+      "brand": "Lamborghini",
+      "name": "Fierrezza",
+      "quantity": 7
+    },
+    {
+      "brand": "Xerjoff",
+      "name": "Erba Gold",
+      "quantity": 5
+    },
+    {
+      "brand": "Xerjoff",
+      "name": "Accento Overdose",
+      "quantity": 2
+    },
+    {
+      "brand": "Xerjoff",
+      "name": "Erba Pura",
+      "quantity": 2
+    },
+    {
+      "brand": "Duran Duran",
+      "name": "Black Moonlight",
+      "quantity": 1
+    },
+    {
+      "brand": "Duran Duran",
+      "name": "Neo Rio",
+      "quantity": 1
+    },
+    {
+      "brand": "Xerjoff",
+      "name": "Accento",
+      "quantity": 2
+    },
+    {
+      "brand": "Maison Francis Kurkdjian",
+      "name": "Oud Satin Mood",
+      "quantity": 1
+    },
+    {
+      "brand": "Maison Francis Kurkdjian",
+      "name": "Baccarat Rouge 540 Red",
+      "quantity": 3
+    },
+    {
+      "brand": "Maison Francis Kurkdjian",
+      "name": "Grand Soir",
+      "quantity": 1
+    },
+    {
+      "brand": "Maison Francis Kurkdjian",
+      "name": "Ciel de Gum",
+      "quantity": 2
+    },
+    {
+      "brand": "Maison Francis Kurkdjian",
+      "name": "Travel Set Baccarat Rouge 540 Red",
+      "quantity": 2
+    },
+    {
+      "brand": "Maison Francis Kurkdjian",
+      "name": "Travel Set Baccarat Rouge 540 White",
+      "quantity": 2
+    },
+    {
+      "brand": "Maison Francis Kurkdjian",
+      "name": "Travel Set Oud Satin Mood",
+      "quantity": 2
+    },
+    {
+      "brand": "Gisada",
+      "name": "Ambassador Intense",
+      "quantity": 1
+    },
+    {
+      "brand": "Gisada",
+      "name": "Ambassador",
+      "quantity": 1
+    },
+    {
+      "brand": "Initio",
+      "name": "Oud for Greatness",
+      "quantity": 1
+    },
+    {
+      "brand": "Initio",
+      "name": "Atomic Rose",
+      "quantity": 1
+    },
+    {
+      "brand": "Initio",
+      "name": "Paragon",
+      "quantity": 2
+    },
+    {
+      "brand": "Initio",
+      "name": "Side Effect Lux",
+      "quantity": 1
+    },
+    {
+      "brand": "Creed",
+      "name": "Viking",
+      "quantity": 4
+    },
+    {
+      "brand": "Gucci",
+      "name": "Guilty Grün",
+      "quantity": 1
+    },
+    {
+      "brand": "Parfums de Marly",
+      "name": "Godolphin",
+      "quantity": 3
+    },
+    {
+      "brand": "Parfums de Marly",
+      "name": "Pegasus",
+      "quantity": 1
+    },
+    {
+      "brand": "Parfums de Marly",
+      "name": "Palatine",
+      "quantity": 3
+    },
+    {
+      "brand": "Giorgio Armani",
+      "name": "Acqua di Gio Pour Homme EDT",
+      "quantity": 1
+    },
+    {
+      "brand": "Emporio Armani",
+      "name": "Stronger With You Powerfully",
+      "quantity": 4
+    },
+    {
+      "brand": "Kilian",
+      "name": "Marijuana",
+      "quantity": 1
+    },
+    {
+      "brand": "Valentino",
+      "name": "Uomo Intense",
+      "quantity": 2
+    },
+    {
+      "brand": "Valentino",
+      "name": "Donna Grau",
+      "quantity": 1
+    },
+    {
+      "brand": "Valentino",
+      "name": "Uomo Born in Roma",
+      "quantity": 2
+    },
+    {
+      "brand": "Givenchy",
+      "name": "Gentleman Reserve Privée",
+      "quantity": 1
+    },
+    {
+      "brand": "Versace",
+      "name": "Eros",
+      "quantity": 4
+    },
+    {
+      "brand": "Versace",
+      "name": "Bright Crystal",
+      "quantity": 1
+    },
+    {
+      "brand": "Versace",
+      "name": "Energy",
+      "quantity": 2
+    },
+    {
+      "brand": "Prada",
+      "name": "Dylan Blue",
+      "quantity": 1
+    },
+    {
+      "brand": "Prada",
+      "name": "Black",
+      "quantity": 1
+    },
+    {
+      "brand": "Montale",
+      "name": "Arabian Tonka",
+      "quantity": 1
+    },
+    {
+      "brand": "Yves Saint Laurent",
+      "name": "Libre",
+      "quantity": 1
+    },
+    {
+      "brand": "Yves Saint Laurent",
+      "name": "La Nuit de L’Homme Le Parfum",
+      "quantity": 1
+    },
+    {
+      "brand": "Yves Saint Laurent",
+      "name": "Libre L’Absolu Platine",
+      "quantity": 1
+    },
+    {
+      "brand": "Yves Saint Laurent",
+      "name": "Berry Crush",
+      "quantity": 3
+    },
+    {
+      "brand": "Yves Saint Laurent",
+      "name": "Libre Intense",
+      "quantity": 1
+    },
+    {
+      "brand": "Jean Paul Gaultier",
+      "name": "Le Male",
+      "quantity": 1
+    },
+    {
+      "brand": "Jean Paul Gaultier",
+      "name": "Le Male Le Parfum",
+      "quantity": 4
+    },
+    {
+      "brand": "Jean Paul Gaultier",
+      "name": "Ultra Male",
+      "quantity": 1
+    },
+    {
+      "brand": "Jean Paul Gaultier",
+      "name": "Le Beau Paradise Garden",
+      "quantity": 1
+    },
+    {
+      "brand": "Jean Paul Gaultier",
+      "name": "Scandal Men Le Parfum",
+      "quantity": 2
+    },
+    {
+      "brand": "Jean Paul Gaultier",
+      "name": "Gaultier 2",
+      "quantity": 2
+    },
+    {
+      "brand": "Jean Paul Gaultier",
+      "name": "Scandal Men",
+      "quantity": 1
+    },
+    {
+      "brand": "Paco Rabanne",
+      "name": "One Million",
+      "quantity": 5
+    },
+    {
+      "brand": "Paco Rabanne",
+      "name": "Fame The Couture",
+      "quantity": 1
+    },
+    {
+      "brand": "Paco Rabanne",
+      "name": "Fame Blooming Pink",
+      "quantity": 2
+    },
+    {
+      "brand": "Dolce & Gabbana",
+      "name": "King",
+      "quantity": 1
+    },
+    {
+      "brand": "Dolce & Gabbana",
+      "name": "Queen",
+      "quantity": 1
+    },
+    {
+      "brand": "Christian Dior",
+      "name": "Ambre Nuit",
+      "quantity": 5
+    },
+    {
+      "brand": "Christian Dior",
+      "name": "Bois d’Argent",
+      "quantity": 2
+    },
+    {
+      "brand": "Nishane",
+      "name": "Zenne",
+      "quantity": 1
+    },
+    {
+      "brand": "Nishane",
+      "name": "Hacivat",
+      "quantity": 1
+    },
+    {
+      "brand": "Tom Ford",
+      "name": "Electric Cherry",
+      "quantity": 2
+    },
+    {
+      "brand": "Tom Ford",
+      "name": "Cherry Smoke",
+      "quantity": 2
+    },
+    {
+      "brand": "Tom Ford",
+      "name": "Mandarino di Amalfi",
+      "quantity": 1
+    },
+    {
+      "brand": "Tom Ford",
+      "name": "Neroli Portofino",
+      "quantity": 3
+    },
+    {
+      "brand": "Tom Ford",
+      "name": "Oud Wood",
+      "quantity": 1
+    },
+    {
+      "brand": "Tom Ford",
+      "name": "Ebene Fume",
+      "quantity": 2
+    },
+    {
+      "brand": "Tom Ford",
+      "name": "Bitter Peach",
+      "quantity": 5
+    },
+    {
+      "brand": "Tom Ford",
+      "name": "Soleil Blanc",
+      "quantity": 2
+    },
+    {
+      "brand": "Tom Ford",
+      "name": "Noir Extreme",
+      "quantity": 1
+    },
+    {
+      "brand": "Tom Ford",
+      "name": "Tubéreuse Nue",
+      "quantity": 1
+    },
+    {
+      "brand": "Tom Ford",
+      "name": "Velvet Orchid",
+      "quantity": 1
+    },
+    {
+      "brand": "Dior",
+      "name": "Sauvage",
+      "quantity": 1
+    },
+    {
+      "brand": "Dior",
+      "name": "Homme Intense",
+      "quantity": 1
+    },
+    {
+      "brand": "Dior",
+      "name": "Midnight Poison",
+      "quantity": 1
+    },
+    {
+      "brand": "Amouage",
+      "name": "Interlude",
+      "quantity": 1
+    },
+    {
+      "brand": "Sospiro",
+      "name": "Laylati",
+      "quantity": 1
+    },
+    {
+      "brand": "Tiziana Terenzi",
+      "name": "Andromeda",
+      "quantity": 1
+    },
+    {
+      "brand": "Tiziana Terenzi",
+      "name": "Kirkè",
+      "quantity": 1
+    },
+    {
+      "brand": "Tiziana Terenzi",
+      "name": "Draco",
+      "quantity": 1
+    },
+    {
+      "brand": "Tiziana Terenzi",
+      "name": "Orion",
+      "quantity": 2
+    },
+    {
+      "brand": "Jo Malone",
+      "name": "Oud Bergamot",
+      "quantity": 3
+    },
+    {
+      "brand": "Jo Malone",
+      "name": "Pomegranate Noir",
+      "quantity": 3
+    },
+    {
+      "brand": "Jo Malone",
+      "name": "Wood Sage & Sea Salt",
+      "quantity": 3
+    },
+    {
+      "brand": "Jo Malone",
+      "name": "Orange Blossom",
+      "quantity": 2
+    },
+    {
+      "brand": "Jo Malone",
+      "name": "Blackberry & Bay",
+      "quantity": 4
+    },
+    {
+      "brand": "Jo Malone",
+      "name": "English Pear & Freesia",
+      "quantity": 4
+    },
+    {
+      "brand": "Jo Malone",
+      "name": "Blush Suede",
+      "quantity": 2
+    },
+    {
+      "brand": "Jo Malone",
+      "name": "Dark Amber & Ginger Lily",
+      "quantity": 1
+    }
+  ],
+  "totalSku": 96,
+  "totalUnits": 193,
+  "updatedAt": "2026-12-10"
+}
