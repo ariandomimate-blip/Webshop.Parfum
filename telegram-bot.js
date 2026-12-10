@@ -48,8 +48,13 @@ function invoiceText(o){return '🧾 ATG PARFUMS · RECHNUNG / BESTELLBESTÄTIGU
 function orderKeyboard(o){const rows=[[cb('🧾 Rechnung','invoice:'+o.orderNumber)]];if(o.paymentStatus!=='BEZAHLT')rows.push([cb('💳 Wallets / QR-Codes','wallets:'+o.orderNumber)],[cb('🔗 TXID eingeben','txid:'+o.orderNumber)]);return {inline_keyboard:rows}}
 async function walletsSend(id,o=null){await send(id,o?'💳 ZAHLUNG FÜR '+o.orderNumber+'\n\nGesamt: '+money(o.total)+'\nStatus: '+o.paymentStatus:'💳 ATG PARFUMS · ZAHLUNGS-WALLETS');for(const [coin,label,address] of [['BTC','₿ Bitcoin (BTC)',wallets.BTC],['SOL','◎ Solana (SOL)',wallets.SOL],['BNB','◆ BNB Smart Chain',wallets.BNB]])if(address){const r=await api('sendPhoto',{chat_id:id,photo:'https://api.qrserver.com/v1/create-qr-code/?size=420x420&margin=12&data='+encodeURIComponent(address),caption:label+'\n\n'+address+(o?'\n\nBestellung: '+o.orderNumber:'')});if(!r.ok)await send(id,label+'\n\n'+address)}}
 async function sendOrder(o){
+  // Keep the order available for the customer's /start=ORDER deep link,
+  // even when no admin chat has been configured yet.
+  save(o);
+  const telegramUrl='https://t.me/'+botUsername+'?start='+encodeURIComponent(o.orderNumber);
+  const supportUrl=supportUsername?'https://t.me/'+supportUsername:'';
   const recipients=[...new Set([...adminChatIds,...(supportChatId?[supportChatId]:[])])];
-  if(!recipients.length)return {ok:false,error:'Kein Telegram-Admin-Chat konfiguriert.'};
+  if(!recipients.length)return {ok:true,adminRecipients:0,adminDeliveryPending:true,telegramUrl,supportUrl};
   let delivered=0;
   for(const id of recipients){
     try{
@@ -58,9 +63,7 @@ async function sendOrder(o){
       else console.error('ATG admin notification failed:',result.description||'Telegram delivery failed');
     }catch(err){console.error('ATG admin notification failed:',err.message)}
   }
-  if(!delivered)return {ok:false,error:'Die Bestellung konnte keinem ATG-Administrator zugestellt werden.'};
-  save(o);
-  return {ok:true,adminRecipients:delivered,telegramUrl:'https://t.me/'+botUsername+'?start='+encodeURIComponent(o.orderNumber),supportUrl:supportUsername?'https://t.me/'+supportUsername:''};
+  return {ok:true,adminRecipients:delivered,adminDeliveryPending:delivered===0,telegramUrl,supportUrl};
 }
 function isAdmin(id,username=''){const x=String(id),u=String(username||'').replace(/^@/,'').toLowerCase();return adminChatIds.has(x)||x===supportChatId||(u&&adminUsernames.has(u))}
 function adminPanelKeyboard(){return {inline_keyboard:[
